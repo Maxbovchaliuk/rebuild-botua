@@ -1,0 +1,6 @@
+crewai[anthropic]>=1.15
+streamlit>=1.40
+pandas
+scikit-learn
+requests
+python-dotenv
