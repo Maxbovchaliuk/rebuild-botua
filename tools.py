@@ -16,7 +16,7 @@ from crewai.tools import tool
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-KB = Path(__file__).parent / "knowledge"
+KB = Path(__file__).parent
 PROZORRO_API = "https://public-api.prozorro.gov.ua/api/2.5"
 PERIOD_START = "2026-08-01"   # analysis window: tenders created Aug-Nov 2026
 PERIOD_END = "2026-11-30"
